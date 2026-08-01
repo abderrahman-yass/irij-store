@@ -1,75 +1,137 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yassoum Store</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css">
+<title>Yassoum Store</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
 <header class="navbar">
-  <div class="logo">Yassoum Store</div>
 
-  <nav>
-    <a href="#">Accueil</a>
-    <a href="#">Téléphones</a>
-    <a href="#">Accessoires</a>
-    <a href="#">Promotions</a>
-    <a href="#">Contact</a>
-  </nav>
+<div class="logo">
+Yassoum Store
+</div>
 
-  <div class="icons">
-    🔍 🌐 🛒 👤
-  </div>
+<nav>
+<a href="#">Accueil</a>
+<a href="#products">Téléphones</a>
+<a href="#">Accessoires</a>
+<a href="#">Promotions</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="icons">
+<button id="dark">🌙</button>
+<button>🔍</button>
+<button>🛒 <span id="cart">0</span></button>
+</div>
+
 </header>
 
 
 <section class="hero">
-  <h1>Les meilleurs smartphones au meilleur prix</h1>
-  <p>Apple • Samsung • Xiaomi • Accessoires</p>
-  <button>Voir les produits</button>
+
+<h1>
+Les meilleurs smartphones au meilleur prix
+</h1>
+
+<p>
+Apple • Samsung • Xiaomi • Accessoires
+</p>
+
+<button>
+Voir les produits
+</button>
+
 </section>
 
 
-<section class="products">
+
+<section class="products" id="products">
 
 <h2>Produits populaires</h2>
 
+
 <div class="cards">
 
+
 <div class="card">
+
 <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500">
+
 <h3>iPhone 16 Pro</h3>
-<p>À partir de 13 999 DH</p>
-<button>Acheter</button>
+
+<p>13 999 DH</p>
+
+<button class="buy">
+Acheter
+</button>
+
+<button class="fav">
+❤️
+</button>
+
 </div>
 
 
+
 <div class="card">
+
 <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500">
+
 <h3>Samsung S25 Ultra</h3>
-<p>À partir de 12 999 DH</p>
-<button>Acheter</button>
+
+<p>12 999 DH</p>
+
+<button class="buy">
+Acheter
+</button>
+
+<button class="fav">
+❤️
+</button>
+
 </div>
+
+
 
 
 <div class="card">
+
 <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=500">
+
 <h3>AirPods Pro</h3>
-<p>À partir de 2 999 DH</p>
-<button>Acheter</button>
+
+<p>2 999 DH</p>
+
+<button class="buy">
+Acheter
+</button>
+
+<button class="fav">
+❤️
+</button>
+
 </div>
+
 
 </div>
 
 </section>
+
+
+
+<footer>
+<p>© 2026 Yassoum Store</p>
+</footer>
 
 
 <script src="script.js"></script>
