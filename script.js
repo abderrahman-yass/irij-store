@@ -1,1 +1,1 @@
-// Yassoum Store Scripts
+console.log("Yassoum Store");
