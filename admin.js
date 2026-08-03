@@ -7,3 +7,11 @@ const firebaseConfig = {
   appId: "1:699636006780:web:88fb39d9f6e617741deef9",
   measurementId: "G-23GPYQ8XX7"
 };
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const app = initializeApp(firebaseConfig);
+
+const auth = getAuth(app);
+const db = getFirestore(app);
