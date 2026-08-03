@@ -1,65 +1,151 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin - Yassoum Store</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yassoum Store Admin</title>
 
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family:Poppins,sans-serif;
-    }
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
 
-    body{
-      background:#111;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      height:100vh;
-    }
+body{
+background:#111;
+color:#fff;
+}
 
-    .login{
-      background:#fff;
-      padding:40px;
-      border-radius:15px;
-      width:350px;
-      text-align:center;
-    }
+#loginPage{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
 
-    h2{
-      margin-bottom:25px;
-    }
+.login{
+background:#fff;
+color:#000;
+padding:30px;
+border-radius:15px;
+width:360px;
+}
 
-    input{
-      width:100%;
-      padding:12px;
-      margin:10px 0;
-      border:1px solid #ccc;
-      border-radius:8px;
-    }
+.login h2{
+margin-bottom:20px;
+text-align:center;
+}
 
-    button{
-      width:100%;
-      padding:12px;
-      background:#000;
-      color:#fff;
-      border:none;
-      border-radius:8px;
-      cursor:pointer;
-      margin-top:10px;
-    }
+.login input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:8px;
+}
 
-    button:hover{
-      opacity:.9;
-    }
-  </style>
+.login button{
+width:100%;
+padding:12px;
+border:none;
+background:#000;
+color:#fff;
+border-radius:8px;
+cursor:pointer;
+}
+
+#adminPage{
+display:none;
+padding:30px;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:30px;
+}
+
+.header button{
+padding:10px 20px;
+background:red;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.form{
+background:#fff;
+color:#000;
+padding:20px;
+border-radius:15px;
+margin-bottom:30px;
+}
+
+.form input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.form button{
+width:100%;
+padding:12px;
+background:#000;
+color:#fff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+#productsList{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+gap:20px;
+} 
+  .card{
+background:#fff;
+color:#000;
+padding:15px;
+border-radius:12px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:contain;
+margin-bottom:10px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.card p{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.card button{
+padding:10px 15px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:red;
+color:#fff;
+}
+</style>
 </head>
 
 <body>
 
+<div id="loginPage">
   <div class="login">
     <h2>Admin Login</h2>
 
@@ -69,8 +155,30 @@
 
     <button id="loginBtn">Se connecter</button>
   </div>
+</div>
 
-  <script type="module" src="admin.js"></script>
+<div id="adminPage">
+
+  <div class="header">
+    <h1>Yassoum Store Admin</h1>
+    <button id="logoutBtn">Déconnexion</button>
+  </div>
+
+  <div class="form">
+    <input id="productName" type="text" placeholder="Nom du téléphone">
+
+    <input id="productPrice" type="number" placeholder="Prix">
+
+    <input id="productImage" type="file">
+
+    <button id="addBtn">Ajouter le téléphone</button>
+  </div>
+
+  <div id="productsList"></div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
 
 </body>
 </html>
